@@ -46,4 +46,3 @@ python report.py
 ```
 Repeat training with seeds 1 and 2 for the full table. Each run takes a few minutes on a laptop CPU.
 
-Developed with Claude Code.
