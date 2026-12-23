@@ -1,0 +1,6 @@
+noforce seed 2 round 0: rollout success 1.00, 6047 samples, loss 0.0045
+noforce seed 2 round 1: rollout success 0.04, 35260 samples, loss 0.0359
+noforce seed 2 round 2: rollout success 0.07, 63445 samples, loss 0.0342
+noforce seed 2 round 3: rollout success 0.27, 89009 samples, loss 0.0429
+noforce seed 2 round 4: rollout success 0.75, 109486 samples, loss 0.0422
+noforce_2 {"success": 0.4, "n": 200, "median_time_s": 3.225, "median_peak_force_N": 3.567282507500204} 149s

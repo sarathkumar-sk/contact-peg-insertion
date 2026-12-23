@@ -1,0 +1,6 @@
+force seed 2 round 0: rollout success 1.00, 6047 samples, loss 0.0031
+force seed 2 round 1: rollout success 0.39, 28530 samples, loss 0.0037
+force seed 2 round 2: rollout success 0.93, 41117 samples, loss 0.0044
+force seed 2 round 3: rollout success 1.00, 47960 samples, loss 0.0037
+force seed 2 round 4: rollout success 1.00, 55034 samples, loss 0.0047
+force_2 {"success": 1.0, "n": 200, "median_time_s": 2.15, "median_peak_force_N": 3.386210172532547} 90s

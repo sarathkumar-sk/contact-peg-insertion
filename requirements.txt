@@ -1,0 +1,5 @@
+mujoco==3.17.0
+torch==2.14.1
+numpy
+matplotlib
+imageio

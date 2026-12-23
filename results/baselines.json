@@ -1,0 +1,20 @@
+{
+ "straight_down": {
+  "success": 0.055,
+  "n": 200,
+  "median_time_s": 1.7,
+  "median_peak_force_N": 3.0190000011223295
+ },
+ "spiral_search": {
+  "success": 0.925,
+  "n": 200,
+  "median_time_s": 4.1,
+  "median_peak_force_N": 3.5981621902527614
+ },
+ "privileged_teacher": {
+  "success": 1.0,
+  "n": 200,
+  "median_time_s": 2.05,
+  "median_peak_force_N": 3.355027461300719
+ }
+}
